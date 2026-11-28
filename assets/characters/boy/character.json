@@ -1,0 +1,22 @@
+{
+  "id": "boy",
+  "name": "男孩",
+  "portrait": "portrait.png",
+  "portrait_size": [
+    447,
+    1000
+  ],
+  "poses": {
+    "idle": "poses/idle.png",
+    "walk": "poses/walk.png",
+    "wave": "poses/wave.png",
+    "cheer": "poses/cheer.png",
+    "crouch": "poses/crouch.png"
+  },
+  "extras": {
+    "walk-8frames": "walk-8frames/walk-8frames.png"
+  },
+  "look": "约九岁男孩，黑色柔软短发，奶油白短袖 T 恤（领口袖口暖米色细边），暖米色及膝短裤，深莓蓝帆布鞋配白袜，脸颊淡粉腮红",
+  "turn": "侧身朝左，3/4 侧视",
+  "prompt_lock": "同一个人物：黑色柔软短发、奶油白短袖T恤（领口袖口暖米细边）、暖米及膝短裤、深莓蓝帆布鞋配白袜、脸颊淡粉腮红；透明水彩多层叠色，低饱和奶油白/暖米/莓蓝配色，结构转折处极细棕色线；身高与比例不变"
+}

@@ -1,0 +1,19 @@
+{
+  "id": "girl",
+  "name": "女孩",
+  "portrait": "portrait.png",
+  "portrait_size": [
+    558,
+    1038
+  ],
+  "poses": {
+    "idle": "poses/idle.png",
+    "walk": "poses/walk.png",
+    "wave": "poses/wave.png",
+    "cheer": "poses/cheer.png",
+    "crouch": "poses/crouch.png"
+  },
+  "look": "齐刘海黑色长发微卷到肩下，白色泡泡袖衬衫，浅蓝直筒牛仔裤，深棕小皮鞋，脸颊淡粉腮红",
+  "turn": "侧身朝左",
+  "prompt_lock": "同一个人物：齐刘海黑色长卷发、白色泡泡袖衬衫、浅蓝直筒牛仔裤、深棕小皮鞋、脸颊淡粉腮红；透明水彩多层叠色，低饱和配色，结构转折处极细棕色线；身高与比例不变"
+}

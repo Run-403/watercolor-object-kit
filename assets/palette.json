@@ -1,0 +1,30 @@
+{
+  "style": "transparent-watercolor-stilllife",
+  "source": "Seedream 5.5, transparent=true, one object per call",
+  "palette": {
+    "cream": "#FBF7EC",
+    "warmBeige": "#E8D9C4",
+    "strawberry": "#D23232",
+    "jamDeep": "#AA1E1E",
+    "berryBlue": "#323246",
+    "leafLight": "#AABE6E",
+    "leafMid": "#829646",
+    "leafDeep": "#324632",
+    "terracotta": "#D2AA82",
+    "blush": "#F2C7C5",
+    "coolShadow": "#C9D2D8",
+    "lineBrown": "#7A5B43"
+  },
+  "rules": {
+    "margin": 0.12,
+    "view": "three-quarter with slight downward angle",
+    "castShadow": "none, intrinsic shading only",
+    "layers": "two to three transparent washes",
+    "maxEdge": 1000,
+    "frameCellMaxEdge": 900
+  },
+  "scripts": {
+    "pack": "pack_object.py --margin 0.12 --edge 1000 [--white-dst ...]",
+    "slice": "slice_strip.py --n N --action NAME --edge 900 --fps 0.11~0.16"
+  }
+}
